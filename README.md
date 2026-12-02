@@ -1,5 +1,7 @@
 # Hi, I’m JM 🙂
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C11YB3ZT)
+
 Docs for the tools I build: [https://docs.jmrecondo.com](https://docs.jmrecondo.com)
 
 Portfolio: [https://jmrecondo.com](https://jmrecondo.com)
